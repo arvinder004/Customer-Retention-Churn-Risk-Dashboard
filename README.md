@@ -2,10 +2,13 @@
 
 > **A "Full-Stack" Data Science application that translates Machine Learning predictions into actionable business insights.**
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://customer-retention-churn-risk-dashboard.streamlit.app/)
 ![Python](https://img.shields.io/badge/Python-3.9-blue)
-![Streamlit](https://img.shields.io/badge/Streamlit-App-ff4b4b)
 ![XGBoost](https://img.shields.io/badge/Model-XGBoost-orange)
 ![Status](https://img.shields.io/badge/Status-Deployed-success)
+
+## 🔗 Live Demo
+👉 **[Click here to view the Interactive Dashboard](https://customer-retention-churn-risk-dashboard.streamlit.app/)**
 
 ## 📖 Executive Summary
 Predicting customer churn is common, but **preventing** it requires actionable data. This project goes beyond standard classification metrics (Accuracy/F1-Score) to provide a **decision-support tool** for Account Managers.
